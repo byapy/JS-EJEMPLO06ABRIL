@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 2</title>
+    <script>
+        function mostrarmensaje(){
+            document.getElementById('mensaje').innerHTML='Hola, has presionado el boton';
+
+        }
+        function cambiarmensaje(){
+            document.getElementById('mensaje').innerHTML='Mensaje cambia';
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="ejemplo2-js.html">Ejemplo 2</a>
+        </nav>
+        <h1>Java Script Ejemplo 2</h1>
+    </header>
+    <main>
+        <h2>JavaScript en el Documento</h2>
+        <button type="button" 
+        onclick="mostrarmensaje()">
+        Click Aqui</button>
+
+        <button type="button" 
+        onclick="cambiarmensaje()">
+        Cambiar Mensaje</button>
+        
+        <p id="mensaje"></p>
+        
+    </main>
+</body>
+</html>
